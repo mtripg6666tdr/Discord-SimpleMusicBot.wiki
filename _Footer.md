@@ -1,0 +1,1 @@
+Copyright ⓒ 2021 mtripg6666tdr All Rights Reserved.
