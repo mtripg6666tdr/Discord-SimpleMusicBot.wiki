@@ -1,1 +1,2 @@
-Welcome to the Discord-SimpleMusicBot wiki!
+"Discord-SimpleMusicBot"のWikiへようこそ!
+ここではBotに関する操作方法及び設定方法の概要を確認することができます。
